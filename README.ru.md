@@ -8,7 +8,7 @@
 
 ## Скачивание и установка
 
-Установите TouchDesigner. Скачайте [UniversalBackground-win-x64.zip](https://github.com/the0dll/universal-background-top/releases/download/v1.0.0/UniversalBackground-win-x64.zip), распакуйте целиком в папку с правом записи и дважды нажмите **run.cmd**. При первом запуске программа скачает четыре исходные модели по HTTPS, сверит SHA-256, подготовит 20 графов ONNX и откроет Universal.toe. Дождитесь открытия проекта. Python и конвертеры входят в архив.
+Установите TouchDesigner 2025.33230 или новее. Скачайте [UniversalBackground-win-x64.zip](https://github.com/the0dll/universal-background-top/releases/download/v1.0.0/UniversalBackground-win-x64.zip), распакуйте целиком в папку с правом записи и дважды нажмите **run.cmd**. При первом запуске программа скачает четыре исходные модели по HTTPS, сверит SHA-256, подготовит 20 графов ONNX и откроет Universal.toe. Дождитесь открытия проекта. Python и конвертеры входят в архив.
 
 ## Быстрый старт
 

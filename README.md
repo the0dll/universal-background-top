@@ -6,7 +6,7 @@ Separate people from a live camera or recorded video in TouchDesigner. Connect o
 
 ## Download and installation
 
-Download [UniversalBackground-win-x64.zip](https://github.com/the0dll/universal-background-top/releases/download/v1.0.0/UniversalBackground-win-x64.zip), extract the entire folder to a writable location and double-click **run.cmd**. Install TouchDesigner first. The first run downloads four original models over HTTPS, verifies SHA-256, builds 20 ONNX graphs and opens Universal.toe. Keep the console open until TouchDesigner starts. Python and the conversion tools are included.
+Download [UniversalBackground-win-x64.zip](https://github.com/the0dll/universal-background-top/releases/download/v1.0.0/UniversalBackground-win-x64.zip), extract the entire folder to a writable location and double-click **run.cmd**. Install TouchDesigner 2025.33230 or later first. The first run downloads four original models over HTTPS, verifies SHA-256, builds 20 ONNX graphs and opens Universal.toe. Keep the console open until TouchDesigner starts. Python and the conversion tools are included.
 
 Once all graphs are present, run.cmd works offline. If setup is interrupted, run it again. Missing graphs require only their corresponding source downloads. Keep Setup, Runtime and UBMask.dll beside the project. GitHub’s source archives are for developers.
 

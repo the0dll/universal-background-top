@@ -8,5 +8,12 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
+for /f "delims=" %%D in ('dir /ad /b /o-n "%ProgramFiles%\Derivative\TouchDesigner.20??.?????" 2^>nul') do (
+  if exist "%ProgramFiles%\Derivative\%%D\bin\TouchDesigner.exe" (
+    start "" "%ProgramFiles%\Derivative\%%D\bin\TouchDesigner.exe" "%~dp0Universal.toe"
+    goto done
+  )
+)
 start "" "%~dp0Universal.toe"
+:done
 popd
