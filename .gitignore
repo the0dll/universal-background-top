@@ -1,0 +1,17 @@
+Runtime/
+*.onnx
+*.dll
+*.obj
+*.zip
+*.mp4
+*.pdb
+*.log
+*.env
+*.toe
+*.tox
+Backup/
+__pycache__/
+*.pyc
+.vs/
+Thumbs.db
+.DS_Store

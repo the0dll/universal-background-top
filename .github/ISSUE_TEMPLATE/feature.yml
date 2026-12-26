@@ -1,0 +1,25 @@
+name: "Feature request"
+description: "Submit a feature request for Universal Background TOP"
+title: "[FEATURE] "
+body:
+  - type: markdown
+    attributes:
+      value: "Remove personal paths and serial numbers. Use one configuration per report. Enter unknown for unavailable metrics."
+  - type: textarea
+    id: field0
+    attributes:
+      label: "What are you trying to achieve?"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "Proposed behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "Current workaround and limitations"
+    validations:
+      required: false

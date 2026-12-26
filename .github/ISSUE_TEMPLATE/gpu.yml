@@ -1,0 +1,55 @@
+name: "GPU compatibility"
+description: "Submit a gpu compatibility for Universal Background TOP"
+title: "[GPU] "
+body:
+  - type: markdown
+    attributes:
+      value: "Remove personal paths and serial numbers. Use one configuration per report. Enter unknown for unavailable metrics."
+  - type: textarea
+    id: field0
+    attributes:
+      label: "GPU model, dedicated memory and driver"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "Windows, TouchDesigner and plugin versions"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "Device selection and active Info Device"
+    validations:
+      required: true
+  - type: textarea
+    id: field3
+    attributes:
+      label: "Input dimensions, project rate and camera or file"
+    validations:
+      required: true
+  - type: textarea
+    id: field4
+    attributes:
+      label: "Model, active precision, processing, mask cap and edge settings"
+    validations:
+      required: true
+  - type: textarea
+    id: field5
+    attributes:
+      label: "Result (works, partial, fails), Status and visual artifacts"
+    validations:
+      required: true
+  - type: textarea
+    id: field6
+    attributes:
+      label: "Mask FPS, Inference Time, VRAM and test duration"
+    validations:
+      required: true
+  - type: textarea
+    id: field7
+    attributes:
+      label: "Reset, device switching and optional FP16 observations"
+    validations:
+      required: false
