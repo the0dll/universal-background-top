@@ -1,5 +1,6 @@
 import sys,glob,onnx,onnxsim
-sys.path.insert(0,'deps/paddle2onnx')
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1] / 'deps' / 'paddle2onnx'))
 import paddle2onnx_cpp2py_export as p
 m=onnx.load_from_string(p.export('static.pdmodel',glob.glob('lite/portrait*/*.pdiparams')[0],13,True,False,True,True,True,{},'onnxruntime','','',False))
 for n in m.graph.node:

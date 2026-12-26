@@ -1,12 +1,5 @@
-# Model inputs and transformations
+# First launch
 
-[Input hashes](origin.txt) · [Runtime hashes](runtime.sha256) · [Terms](../LICENSE-AUDIT.md)
+run.cmd calls the embedded CPython interpreter with isolated imports. Setup/bootstrap.py fetches [Selfie](https://github.com/obs-backgroundremoval/obs-backgroundremoval/tree/75e90ec0d25cb711b34a834dbb25ed3c43d95de9/data/models), [PP-HumanSeg](https://github.com/PaddlePaddle/PaddleSeg/blob/release/2.8/contrib/PP-HumanSeg/README.md), [RVM](https://github.com/PeterL1n/RobustVideoMatting/releases/tag/v1.0.0) and [MODNet](https://huggingface.co/Xenova/modnet) when needed. [Input hashes](origin.txt) are checked before parsing.
 
-Use an empty working directory with Runtime and the contents of Source/models. The developer scripts require Python, NumPy, ONNX, onnxsim, protobuf and the Paddle2ONNX native extension. Graph rewrites depend on exact input node identifiers.
-
-* Copy the OBS Selfie graph to Runtime/selfie.onnx.
-* Extract lite.zip under lite. Run prefix.py then lite.py to fix adaptive pooling and export the softmax graph.
-* Place rvm.onnx and mod.onnx in the working directory. Run prepare.py, ratio.py and fix.py for fixed spatial dimensions, recurrent state and Resize compatibility. Run graphs.py to export guided and foreground atlases.
-* Run convert.py once after all ten FP32 graphs exist. It keeps float interfaces and generates ten half-precision variants. Compare filenames and digests before packaging. Different simplifier versions can change serialized graphs.
-
-The runtime also needs both ORT DLLs and DirectML.dll at the paths specified in the manifest.
+prefix.py and lite.py export the portrait model. prepare.py specializes shapes. graphs.py exports RVM coefficient and foreground atlases. convert.py produces FP16 variants. [Runtime manifest](runtime.sha256) lists the expected outputs. Keep the Runtime folder and the DLLs together. If a DLL is missing, extract the full archive again.

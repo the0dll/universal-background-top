@@ -1,5 +1,7 @@
+from pathlib import Path
 import onnx as o,onnxsim,numpy as np
 for name in ['rvm','mod']:
+ if not Path(name+".onnx").exists():continue
  for w,h in [(512,288),(768,448)]:
     m=o.load(name+'.onnx')
     g=m.graph

@@ -6,12 +6,14 @@ Separate people from a live camera or recorded video in TouchDesigner. Connect o
 
 ## Download and installation
 
-Choose the **win-x64** ZIP in [Releases](https://github.com/the0dll/universal-background-top/releases). The full package is pending redistribution clearance for model weights. Code → Download ZIP contains source only. The Windows package includes 20 ONNX graphs and all runtime libraries. No Python or compiler is required.
+Download [UniversalBackground-win-x64.zip](https://github.com/the0dll/universal-background-top/releases/download/v1.0.0/UniversalBackground-win-x64.zip), extract the entire folder to a writable location and double-click **run.cmd**. Install TouchDesigner first. The first run downloads four original models over HTTPS, verifies SHA-256, builds 20 ONNX graphs and opens Universal.toe. Keep the console open until TouchDesigner starts. Python and the conversion tools are included.
+
+Once all graphs are present, run.cmd works offline. If setup is interrupted, run it again. Missing graphs require only their corresponding source downloads. Keep Setup, Runtime and UBMask.dll beside the project. GitHub’s source archives are for developers.
 
 ## Quick start
 
-1. Extract the full Windows package to a writable folder. Keep UBMask.dll and the entire Runtime directory beside the project.
-2. Open Universal.toe or run.cmd. Select **/project1/motion → File** and choose footage of a person. The built-in TouchDesigner placeholder may produce an empty mask.
+1. Wait for Universal.toe to open.
+2. Select **/project1/motion → File** and choose footage of a person. The built-in TouchDesigner placeholder may produce an empty mask.
 3. On UniversalBackground press **Background → Reset State**. Wait for the first mask, check **Info → Device** and view **result**. Switch Output to Mask to inspect hair and hands.
 4. For live input open Camera.toe and choose a device on camera. In your own saved project copy UBMask.dll and Runtime beside the .toe, drag in UniversalBackground.tox and connect a TOP. Keep the output cooking.
 
