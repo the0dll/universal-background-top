@@ -1,9 +1,5 @@
-# Build scope
+# Build on Windows x64
 
-This beta exposes the build commands and the three readable control DATs. The scripts rely on a separately obtained TouchDesigner installation, CPUMemoryTOP headers, native sources, compatibility headers and expanded scenes. The latter three remain outside this public snapshot. The build cannot complete from this checkout.
+Install TouchDesigner 2025.33230 with its C++ samples. Extract [LLVM-MinGW UCRT x64](https://github.com/mstorsjo/llvm-mingw/releases/tag/20250305) and [ONNX Runtime DirectML](https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime.DirectML/1.22.0) beside the checkout as llvm-mingw-20250305-ucrt-x86_64 and ort respectively. Run build.cmd at the repository root. The first compilation targets the MSVC ABI for the TOP interface. The second links the engine into UBMask.dll.
 
-The local reference uses TouchDesigner 2025.33230, LLVM-MinGW UCRT x86_64 20250305 and the native headers from [ONNX Runtime DirectML 1.22.0](https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime.DirectML/1.22.0). build.cmd compiles the ABI wrapper with the MSVC target and links the engine against DXGI. run.cmd opens Universal.toe in a complete installation.
-
-Source/controls.py handles preset transitions and resets. Source/initialize.py schedules reconciliation. Source/metrics.py reads the component's internal nodes. These files are TouchDesigner DAT bodies. Standalone Python lacks their host context.
-
-See [startup verification](docs/STARTUP.md) and [runtime provenance](docs/MODELS.md).
+Use TouchDesigner bin tools toeexpand and toecollapse for project round trips. Run toecollapse Universal.toe in Source with Universal.toe.dir and Universal.toe.toc together. Repeat for Camera.toe. Save /project1/UniversalBackground as UniversalBackground.tox from the network editor. Place the projects alongside UBMask.dll and Runtime in a writable directory. See [model preparation](docs/MODELS.md).

@@ -1,0 +1,15 @@
+?
+pixeldat 0 compose_pixel
+computedat 0 compose_compute
+vec0name 0 showMask
+vec0valuex 17 0.5 parent().par.Ubmode.menuIndex
+vec0valuey 17 0 getattr(op('mask').par,'Ubfx',0)
+vec0valuez 17 0 parent().par.Ubfgr
+vec0valuew 17 0 parent().par.Ubedge
+format 0 rgba8fixed
+vec1name 0 post
+vec1valuex 17 1 parent().par.Ubfeather
+vec1valuey 17 1 parent().par.Ubsize
+vec1valuez 0 1
+vec1valuew 0 1
+?

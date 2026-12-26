@@ -4,9 +4,11 @@
 
 Separate people from a live camera or recorded video in TouchDesigner. Connect one TOP and use the output as a premultiplied cutout for compositing or as a grayscale mask for downstream effects. Inference runs locally through ONNX Runtime and DirectML.
 
-## Quick start
+## Download and installation
 
-**v1.0.0-beta.1 is a partial source release.** It contains the original control DAT scripts, launch and build scripts, documentation and runtime checksums. The native plugin, shaders, networks, weights and DLLs remain outside this release pending provenance review. This checkout alone cannot run the TOP. The workflow below describes the complete local RC1 package.
+Choose the **win-x64** ZIP in [Releases](https://github.com/the0dll/universal-background-top/releases). The full package is pending redistribution clearance for model weights. Code → Download ZIP contains source only. The Windows package includes 20 ONNX graphs and all runtime libraries. No Python or compiler is required.
+
+## Quick start
 
 1. Extract the full Windows package to a writable folder. Keep UBMask.dll and the entire Runtime directory beside the project.
 2. Open Universal.toe or run.cmd. Select **/project1/motion → File** and choose footage of a person. The built-in TouchDesigner placeholder may produce an empty mask.
@@ -50,7 +52,7 @@ For a blank output check the input and Status, try Auto, FP32 and Reset State. R
 
 ## Radeon RX 5700 XT timings
 
-0.9.1 benchmark, automatic device, Sync, RGBA, refined edges and RVM foreground enabled. Medians of 34 accepted frames per row after warm-up. Run measures inference including tensor transfers. TOP measures internal C++ execution excluding downstream rendering and GLSL.
+Automatic device, Sync, RGBA, refined edges and RVM foreground enabled. Medians of 34 accepted frames per row after warm-up. Run measures inference including tensor transfers. TOP measures internal C++ execution excluding downstream rendering and GLSL.
 
 | Model | Run (ms) | TOP (ms) |
 |---|---:|---:|
@@ -65,12 +67,8 @@ For a blank output check the input and Status, try Auto, FP32 and Reset State. R
 
 Open Issues and choose Bug report, Feature request or GPU compatibility. Include a minimal network, build, driver, active GPU, model, precision and observed Status. Remove private paths from logs. Reports from untested GPUs are welcome.
 
-## Licensing
+## Licensing and credits
 
-[MIT](LICENSE.md) applies to original documentation, issue forms, build.cmd, run.cmd and the three control scripts. The [provenance review](docs/PROVENANCE.md) records why the native adapter, shader and networks are withheld. The Selfie export chain, PP-HumanSeg parameters and RVM weight permissions remain unresolved. MODNet attribution and modification notices, SDK scope, DirectML terms and static library notices are tracked in the [audit](LICENSE-AUDIT.md). Silence from a rights holder grants no permission.
+[MIT](LICENSE.md) covers original code. See [third-party licenses](LICENSE-AUDIT.md) for model and library terms.
 
-## Verification and credits
-
-[Startup test](docs/STARTUP.md) · [GPU report](.github/ISSUE_TEMPLATE/gpu.yml)
-
-Thanks to MediaPipe, OBS Background Removal, PaddlePaddle, Robust Video Matting, MODNet, Xenova, TD RVM Bridge, Derivative, Microsoft and LLVM-MinGW. See the audit for links and individual terms.
+MediaPipe · OBS Background Removal · PaddleSeg · Robust Video Matting · MODNet · Xenova · Derivative · Microsoft · LLVM-MinGW

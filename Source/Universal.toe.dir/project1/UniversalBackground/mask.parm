@@ -1,0 +1,13 @@
+?
+plugin 0 UBMask.dll
+format 17 mono8fixed "'rgba16float' if me.par.Ubfx else 'mono8fixed'"
+Ubrate 67108945 auto parent().par.Ubrate
+Ubasync 67108945 1 parent().par.Ubasync.menuIndex
+Ubfx 67108945 0 "(2 if parent().par.Ubedge else int(parent().par.Ubfgr.eval())) if parent().par.Ubmodel.menuIndex in (2,3) else 0"
+Ubsource 67108945 0 "parent().inputs[0].id if parent().inputs else 0"
+Ubwidth 67108945 0 op('image').width
+Ubheight 67108945 0 op('image').height
+Ubmodel 67108945 selfie parent().par.Ubmodel
+Ubprecision 67108945 auto parent().par.Ubprecision
+Ubdevice 67108945 auto parent().par.Ubdevice.eval()
+?

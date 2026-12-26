@@ -1,0 +1,8 @@
+?
+pixeldat 0 sample_pixel
+computedat 0 sample_compute
+outputresolution 0 custom
+resolutionw 17 256 [256,256,512,768,512,768][parent().par.Ubmodel.menuIndex]
+resolutionh 17 256 [256,144,288,448,288,448][parent().par.Ubmodel.menuIndex]
+format 0 rgba8fixed
+?

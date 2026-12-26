@@ -1,6 +1,6 @@
 # License scope
 
-The following MIT terms cover only original documentation, issue forms, build.cmd, run.cmd and original TouchDesigner control scripts in Source (controls.py, metrics.py and initialize.py). All third-party works, SDK materials, networks, shaders, model graphs, conversion code, C++ and binary artifacts are excluded from this grant.
+MIT covers original contributions including C++, shims, project networks, shaders, controls, conversion scripts and documentation. Third-party material retains its own terms. See LICENSE-AUDIT.md. This grant excludes weights and SDK materials.
 
 MIT License
 

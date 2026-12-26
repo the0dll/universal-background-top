@@ -1,0 +1,14 @@
+?
+pages 1 Background
+235933967 Ubrate "Mask FPS" 2 0 auto "" Background 4097 5 auto Auto f15 15 f24 24 f30 30 f60 60 0
+772804866 Ubasync Processing 1 1 0 0 1 1 1 2 1 "" "" Background 1
+772804866 Ubfx "RVM Output" 1 1 0 0 1 1 1 2 0 "" "" Background 2
+772804866 Ubsource "Source ID" 1 1 0 0 1 1 1 2 0 "" "" Background 3
+772804866 Ubwidth "Source Width" 1 1 0 0 1 1 1 2 0 "" "" Background 4
+772804866 Ubheight "Source Height" 1 1 0 0 1 1 1 2 0 "" "" Background 5
+235933967 Ubmodel Model 2 0 selfie "" Background 4097 6 selfie "Selfie 256x256" lite "PP-HumanSeg V2 Lite 256x144" rvm512 "RVM 512x288" rvm768 "RVM 768x448" mod512 "MODNet 512x288" mod768 "MODNet 768x448" 6
+235933967 Ubprecision Precision 2 0 auto "" Background 4097 3 auto Auto fp32 FP32 fp16 FP16 7
+235933967 Ubdevices Hardware 2 0 auto "" Background 4097 2 auto Auto gpu1002731f38101462000000c1_0 "DXGI 0 | AMD Radeon RX 5700 XT" 8
+235933956 Ubdevice Device 2 0 auto "" Background 9
+772804869 Ubreset "Reset State" 1 1 0 0 1 1 1 2 0 "" "" Background 10
+?

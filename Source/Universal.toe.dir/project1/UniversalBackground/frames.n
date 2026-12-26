@@ -1,0 +1,9 @@
+TOP:cache
+tile -360 340 130 90
+flags =  parlanguage 0
+inputs
+{
+0 	image
+}
+color 0.67 0.67 0.67 
+end

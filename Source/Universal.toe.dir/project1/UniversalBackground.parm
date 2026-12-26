@@ -1,0 +1,11 @@
+?
+Diagdevice 67109201 "" me.op('metrics').module.read(me,'Device')
+Diagbackend 67109201 "" me.op('metrics').module.read(me,'Backend')
+Diagprecision 67109201 "" me.op('metrics').module.read(me,'Precision')
+Diagproject 67109201 "" me.op('metrics').module.read(me,'Project')
+Diagrate 67109201 "" me.op('metrics').module.read(me,'Rate')
+Diaginference 67109201 "" me.op('metrics').module.read(me,'Inference')
+Diaglatency 67109201 "" me.op('metrics').module.read(me,'Latency')
+Diagmemory 67109201 "" me.op('metrics').module.read(me,'Memory')
+Diagstatus 67109201 "" me.op('metrics').module.read(me,'Status')
+?

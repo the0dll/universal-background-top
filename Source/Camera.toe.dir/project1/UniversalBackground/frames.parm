@@ -1,0 +1,6 @@
+?
+active 17 on "parent().par.Ubasync.menuIndex==2 and bool((op('stats')['ub_capture'] or [0])[0])"
+cachesize 0 2
+outputindex 17 0 "-(op('stats')['ub_pending'] or [0])[0]"
+alwayscook 0 on
+?
